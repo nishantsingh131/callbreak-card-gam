@@ -16,7 +16,9 @@ The Firebase console currently shows **Spark — No-cost ($0/month)**. Keep the 
 
 For free deployment, use GitHub Pages with a public repository and the default `github.io` address. A custom domain is optional and its registration may cost money.
 
-Before deploying to GitHub Pages, open **Authentication → Settings → Authorized domains** and add the default `github.io` hostname. Add only the hostname, not the `https://` prefix or repository path. If you later use a custom domain, add its hostname too; domain registration is outside the free Firebase and GitHub Pages setup and may cost money.
+The GitHub Pages site is published at `https://nishantsingh131.github.io/callbreak-card-gam/`. In Firebase, open **Authentication → Settings → Authorized domains** and add `nishantsingh131.github.io` (hostname only—no `https://` or repository path). If you later use a custom domain, add its hostname too; domain registration is outside the free Firebase and GitHub Pages setup and may cost money.
+
+The site includes a canonical URL, crawler rules, a sitemap, Open Graph/Twitter share metadata, and structured WebApplication data. After publishing updates, submit `https://nishantsingh131.github.io/callbreak-card-gam/sitemap.xml` in Google Search Console and Bing Webmaster Tools. Search indexing and ranking are controlled by those search engines and are not guaranteed.
 
 ## Create the Firebase project
 

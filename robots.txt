@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://nishantsingh131.github.io/callbreak-card-gam/sitemap.xml
